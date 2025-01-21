@@ -24,8 +24,8 @@
 
 **Explore more:** 
  
-### [Meetings](Meetings.md)
-### [Events](Events.md)
-### [Projects](Projects.md)
-### [Workshops](Workshops.md)
+### [Meetings](https://github.com/mrdonlee/uel_computing/wiki/Meetings.md)
+### [Events](https://github.com/mrdonlee/uel_computing/wiki/Events.md)
+### [Projects](https://github.com/mrdonlee/uel_computing/wiki/Projects.md)
+### [Workshops](https://github.com/mrdonlee/uel_computing/wiki/Workshops.md)
 
